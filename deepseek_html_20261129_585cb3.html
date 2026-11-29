@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>С Днём матери, мама!</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fdf6f0 0%, #fce4ec 50%, #f8e1e7 100%);
+    color: #4a3b3b;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+  .card {
+    background: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 50px 40px;
+    max-width: 760px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(200, 120, 140, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    animation: fadeIn 1.5s ease;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .heart {
+    font-size: 60px;
+    animation: pulse 2s infinite;
+    display: inline-block;
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+  }
+  h1 {
+    font-size: 40px;
+    margin: 20px 0 10px;
+    color: #c2185b;
+    letter-spacing: 1px;
+  }
+  .subtitle {
+    font-size: 18px;
+    color: #8d6e63;
+    font-style: italic;
+    margin-bottom: 35px;
+  }
+
+  /* --- Блок с тремя фото --- */
+  .photos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+  }
+  .photo-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .photo-frame {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f8bbd0, #f48fb1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 13px;
+    text-align: center;
+    border: 5px solid #fff;
+    box-shadow: 0 10px 25px rgba(194, 24, 91, 0.25);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+  .photo-frame:hover { transform: scale(1.05); }
+  .photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .photo-caption {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #8d6e63;
+    font-style: italic;
+  }
+
+  .message {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #5d4037;
+    margin-bottom: 25px;
+    text-align: left;
+  }
+  .message p { margin-bottom: 15px; }
+  .kids {
+    font-size: 22px;
+    color: #c2185b;
+    margin: 10px 0 20px;
+    letter-spacing: 6px;
+  }
+  .signature {
+    font-size: 20px;
+    font-style: italic;
+    color: #c2185b;
+    margin-top: 20px;
+  }
+  .flowers {
+    font-size: 30px;
+    letter-spacing: 10px;
+    margin-top: 20px;
+  }
+
+  /* Мобильная версия — фото в столбик */
+  @media (max-width: 520px) {
+    .photos { flex-direction: column; align-items: center; gap: 15px; }
+    .photo-frame { width: 130px; height: 130px; }
+    h1 { font-size: 30px; }
+    .card { padding: 35px 22px; }
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="heart">💐</div>
+    <h1>С Днём матери!</h1>
+    <p class="subtitle">Самому дорогому человеку на свете</p>
+
+    <!-- ТРИ ФОТО -->
+    <div class="photos">
+      <div class="photo-item">
+        <div class="photo-frame">
+          <img src="foto1.jpg" alt="Фото 1">
+        </div>
+        <div class="photo-caption">ребёнок №1</div>
+      </div>
+      <div class="photo-item">
+        <div class="photo-frame">
+          <img src="foto2.jpg" alt="Фото 2">
+        </div>
+        <div class="photo-caption">ребёнок №2</div>
+      </div>
+      <div class="photo-item">
+        <div class="photo-frame">
+          <img src="foto3.jpg" alt="Фото 3">
+        </div>
+        <div class="photo-caption">ребёнок №3</div>
+      </div>
+    </div>
+
+    <div class="message">
+      <p>Дорогая мама!</p>
+      <p>В этот день хочу сказать тебе спасибо за твою бесконечную заботу. Ты вырастила троих детей — и каждый из нас знает: где бы мы ни были, ты всегда думаешь о нас, переживаешь и ждёшь.</p>
+      <p>Ты умеешь согреть одним звонком, накормить одним словом и поддержать, когда весь мир против. Спасибо за твоё терпение, за твои руки, за твоё сердце, в котором хватает места на всех нас.</p>
+      <p>Мы тебя очень любим. Пусть каждый день приносит тебе радость, здоровье и спокойствие — ты это заслужила.</p>
+    </div>
+
+    <div class="kids">👦 👧 👦</div>
+    <div class="signature">С любовью, твои трое детей ❤️</div>
+    <div class="flowers">🌸 🌷 🌸</div>
+  </div>
+</body>
+</html>
